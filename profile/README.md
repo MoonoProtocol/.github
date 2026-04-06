@@ -13,11 +13,4 @@ Borrow SOL to launch tokens. Provide liquidity and earn interest.
 ## Community
 
 - **Discord** — [Join](https://discord.gg/3f2J6JAD)
-- **X (Twitter)** — [@DeFi_Monno](https://x.com/DeFi_Monno)
-
-## Repositories
-
-| Repository | Description |
-|---|---|
-| [moono-solana2](https://github.com/MoonoProtocol/moono-solana2) | Core Solana programs (smart contracts) |
-| [moono-docs](https://github.com/MoonoProtocol/moono-docs) | Protocol documentation |
+- **X (Twitter)** — [@MoonoProtocol](https://x.com/MoonoProtocol)

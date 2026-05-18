@@ -12,5 +12,5 @@ Borrow SOL to launch tokens. Provide liquidity and earn interest.
 
 ## Community
 
-- **Discord** — [Join](https://discord.gg/3f2J6JAD)
+- **Discord** — [Join](https://discord.gg/KAescKzpXZ)
 - **X (Twitter)** — [@MoonoProtocol](https://x.com/MoonoProtocol)

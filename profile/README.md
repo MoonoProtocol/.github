@@ -8,7 +8,7 @@ Borrow SOL to launch tokens. Provide liquidity and earn interest.
 
 - **App** — [app.moono.me](https://app.moono.me)
 - **Documentation** — [docs.moono.me](https://docs.moono.me)
-- **IPFS Mirror** — [IPNS link](https://k51qzi5uqu5dlztn13eice0fixpjzzq3t7qkdz3wr0ve7zxwml3v52uj1orgl1.ipns.dweb.link)
+- **IPFS Mirror** — [IPNS link](https://ipfs.geek.foundation/ipns/k51qzi5uqu5dkcd1cjf1nkei8zjdugoy2ynd7zyqfsb5bf0wmubjseuy98fw96)
 
 ## Community
 
